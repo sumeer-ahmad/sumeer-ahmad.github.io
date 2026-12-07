@@ -15,6 +15,7 @@ Built from the [al-folio](https://github.com/alshedivat/al-folio) template (v1.x
 | `_pages/{projects,publications}.md` | Page settings (titles, nav order). Demo pages were removed. |
 | `_pages/blog.html` | Blog page: card grid with filter tabs (Writing, Talks, In the news). Layout and styles live here. |
 | `_data/blog.yml` | Blog page entries: type, date, source, title, 2 to 3 line summary, link buttons. Add a new entry here; no HTML needed. |
+| `_pages/service.html`, `_data/service.yml` | Service page (nav item "service"): program committees and reviewing, grouped, newest first. Add an entry to `service.yml` (group `committee` or `reviewing`, role, venue, year, url). Never say a review role came from reciprocal reviewing: that reveals a paper under double-blind review. |
 | `_pages/cv.html` | `/cv/` redirects straight to `assets/pdf/Sumeer_Ahmad_CV.pdf`. To update the CV, replace that PDF (keep the file name). |
 | `_projects/*.md` | One file per project. `category: current` or `past`, `importance` sets the order. |
 | `_bibliography/papers.bib` | Publications. `selected = {true}` shows a paper on the home page. A bare file name in `pdf = {...}` links to `assets/pdf/<name>`; a full URL links out. |

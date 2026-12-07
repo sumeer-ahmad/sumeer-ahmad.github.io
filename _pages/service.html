@@ -1,0 +1,56 @@
+---
+layout: page
+permalink: /service/
+title: service
+description: Program committees and reviewing.
+nav: true
+nav_order: 4
+---
+
+{%- assign groups = "committee,reviewing" | split: "," -%}
+{%- assign headings = "Program committees,Reviewing" | split: "," -%}
+{%- assign icons = "fa-solid fa-users,fa-solid fa-file-pen" | split: "," -%}
+
+<style>
+  .sv-group { margin-bottom: 2rem; }
+  .sv-group h2 { font-size: 1.35rem; margin-bottom: 0.9rem; }
+  .sv-list { display: flex; flex-direction: column; gap: 0.75rem; }
+  .sv-item {
+    display: flex; align-items: center; gap: 1rem; padding: 0.9rem 1.1rem;
+    background: var(--global-card-bg-color); border: 1px solid var(--global-divider-color); border-radius: 0.6rem;
+    color: var(--global-text-color); transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  a.sv-item:hover { text-decoration: none; transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12); color: var(--global-text-color); }
+  .sv-icon {
+    flex: 0 0 2.4rem; height: 2.4rem; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+    background: var(--global-theme-color); color: var(--global-hover-text-color); font-size: 1rem;
+  }
+  .sv-body { flex: 1; min-width: 0; line-height: 1.35; }
+  .sv-role { font-weight: 500; }
+  .sv-venue { font-size: 0.92rem; color: var(--global-text-color-light); }
+  .sv-year {
+    font-size: 0.85rem; font-weight: 600; color: var(--global-theme-color); border: 1px solid var(--global-theme-color);
+    border-radius: 999px; padding: 0.1rem 0.65rem; white-space: nowrap;
+  }
+</style>
+
+{%- for g in groups %}
+  {%- assign items = site.data.service | where: "group", g | sort: "year" | reverse -%}
+  {%- if items.size > 0 %}
+    <section class="sv-group">
+      <h2>{{ headings[forloop.index0] }}</h2>
+      <div class="sv-list">
+        {%- for s in items %}
+          {%- if s.url %}<a class="sv-item" href="{{ s.url }}">{% else %}<div class="sv-item">{% endif %}
+            <span class="sv-icon"><i class="{{ icons[forloop.parentloop.index0] }}"></i></span>
+            <div class="sv-body">
+              <div class="sv-role">{{ s.role }}</div>
+              <div class="sv-venue">{{ s.venue }}</div>
+            </div>
+            <span class="sv-year">{{ s.year }}</span>
+          {%- if s.url %}</a>{% else %}</div>{% endif %}
+        {%- endfor %}
+      </div>
+    </section>
+  {%- endif %}
+{%- endfor %}

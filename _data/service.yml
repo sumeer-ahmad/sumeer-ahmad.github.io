@@ -1,0 +1,14 @@
+# Entries for the service page (_pages/service.html), grouped by `group`, newest first within a group.
+# group: committee | reviewing   (sets the section and icon)
+# Do not say how a review role came about (e.g. reciprocal reviewing): it can reveal a paper under double-blind review.
+- group: committee
+  role: Shadow Technical Program Committee
+  venue: ACM Internet Measurement Conference (IMC)
+  year: 2025
+  url: https://conferences.sigcomm.org/imc/2025/shadow-tpc/
+
+- group: reviewing
+  role: Reviewer
+  venue: The ACM Web Conference (WWW)
+  year: 2027
+  url: https://www2027.thewebconf.org/
