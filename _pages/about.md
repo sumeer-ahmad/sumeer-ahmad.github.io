@@ -32,6 +32,11 @@ latest_posts:
     .profile img { margin: 0; }
     .profile .more-info { text-align: left; }
   }
+  /* Pull the bio up toward the navbar (home page only) */
+  /* .mt-5 is an !important rule inside a CSS cascade layer, which beats unlayered !important, so offset .post instead */
+  .post { margin-top: -1.75rem; }
+  .post-header { margin: 0; }
+  .post .desc { margin-bottom: 0.75rem; }
   /* Support section */
   .support-section { margin-bottom: 2rem; }
   .support-intro { color: var(--global-text-color-light); }

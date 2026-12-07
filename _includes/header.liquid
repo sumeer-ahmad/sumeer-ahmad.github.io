@@ -121,7 +121,8 @@
             <!-- Search -->
             <li class="nav-item">
               <button id="search-toggle" type="button" title="Search" aria-label="Open search">
-                <span class="nav-link"><i class="fa-solid fa-magnifying-glass"></i></span>
+                {% comment %} site customization: no "nav-link" class here, because al_search's shortcut-key.js rewrites "#search-toggle .nav-link" to show the shortcut on Macs {% endcomment %}
+                <span class="search-icon" style="display: block; padding: 8px; line-height: 24px"><i class="fa-solid fa-magnifying-glass"></i></span>
               </button>
             </li>
           {% endif %}
