@@ -32,6 +32,20 @@ latest_posts:
     .profile img { margin: 0; }
     .profile .more-info { text-align: left; }
   }
+  /* Support section */
+  .support-section { margin-bottom: 2rem; }
+  .support-intro { color: var(--global-text-color-light); }
+  .support-logos { display: flex; flex-wrap: wrap; gap: 1rem; }
+  .support-card {
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.4rem;
+    width: 220px; min-height: 110px; padding: 1rem 1.25rem; border: 1px solid var(--global-divider-color);
+    border-radius: 0.6rem; background: var(--global-card-bg-color); color: #0c1c2c;
+    transition: box-shadow 0.15s ease, transform 0.15s ease;
+  }
+  .support-card:hover { text-decoration: none; transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12); }
+  html[data-theme="dark"] .support-card { color: #ffffff; }
+  .support-logo svg { width: 170px; height: auto; display: block; }
+  .support-note { font-size: 0.75rem; color: var(--global-text-color-light); text-align: center; }
 </style>
 
 I am a PhD student in Computer Science at UBC, advised by [Nguyen Phong Hoang](https://homepage.np-tokumei.net/). I study Internet censorship and privacy through network measurements.

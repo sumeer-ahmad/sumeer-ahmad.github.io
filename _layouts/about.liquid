@@ -64,6 +64,22 @@ layout: default
       {% include selected_papers.liquid %}
     {% endif %}
 
+    <!-- Support (site customization: funders from _data/support.yml) -->
+    {% if site.data.support and site.data.support.size > 0 %}
+      <h2>support</h2>
+      <div class="support-section">
+        <p class="support-intro">I am grateful to the organizations that have supported my research.</p>
+        <div class="support-logos">
+          {% for org in site.data.support %}
+            <a class="support-card" href="{{ org.url }}" title="{{ org.name }}: {{ org.note }}">
+              <span class="support-logo">{% include logos/{{ org.logo }} %}</span>
+              {% if org.note %}<span class="support-note">{{ org.note }}</span>{% endif %}
+            </a>
+          {% endfor %}
+        </div>
+      </div>
+    {% endif %}
+
     <!-- Social -->
     {% if page.social %}
       <div class="social">

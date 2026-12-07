@@ -10,6 +10,7 @@ Built from the [al-folio](https://github.com/alshedivat/al-folio) template (v1.x
 | `_config.yml` | Site name, description, URL (`url: https://sumeer-ahmad.github.io`, `baseurl:` empty), feature flags |
 | `_pages/about.md` | Home page: bio, subtitle, photo settings, address. A small `<style>` block at the top makes the photo round, smaller and right-aligned (left-aligned on phones). The news section is turned off. |
 | `_layouts/about.liquid` | Copy of the al-folio home layout with one change: the heading says "publications" instead of "selected publications". After a theme upgrade, recopy it from the al_folio_core gem and redo that edit. |
+| `_data/support.yml`, `_includes/logos/` | Funders shown in the "support" section below publications on the home page (currently the Internet Society, for the 2025 Pulse fellowship). Add a funder: put its logo as an inline SVG with `fill="currentColor"` in `_includes/logos/` and add an entry to `support.yml`. The section is rendered by `_layouts/about.liquid`. |
 | `_includes/header.liquid` | Copy of the al-folio navbar with one change: the search button shows only the magnifier icon, without the "ctrl k" label. Same upgrade note as above. |
 | `_pages/{projects,publications}.md` | Page settings (titles, nav order). Demo pages were removed. |
 | `_pages/blog.html` | Blog page: card grid with filter tabs (Writing, Talks, In the news). Layout and styles live here. |

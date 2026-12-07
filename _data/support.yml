@@ -1,0 +1,6 @@
+# Funders shown in the "support" section of the home page (_layouts/about.liquid).
+# logo: file name in _includes/logos/ (inline SVG using fill="currentColor")
+- name: Internet Society
+  logo: isoc.svg
+  url: https://www.internetsociety.org/fellowships/pulse-research/2025-fellows-and-mentors/
+  note: 2025 Pulse IPv6 Research Fellowship
