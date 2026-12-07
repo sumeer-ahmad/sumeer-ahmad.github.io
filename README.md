@@ -18,7 +18,7 @@ Built from the [al-folio](https://github.com/alshedivat/al-folio) template (v1.x
 | `_projects/*.md` | One file per project. `category: current` or `past`, `importance` sets the order. |
 | `_bibliography/papers.bib` | Publications. `selected = {true}` shows a paper on the home page. A bare file name in `pdf = {...}` links to `assets/pdf/<name>`; a full URL links out. |
 | `assets/pdf/ahmad2026morespace.pdf` | Self-hosted copy of the PoPETs 2026 paper (publisher version, CC BY 4.0, identical to petsymposium.org). Linked from the PDF button so Google Scholar can index it as a version. |
-| `_data/socials.yml` | Email, Google Scholar, GitHub, LinkedIn and CV icons |
+| `_data/socials.yml` | Google Scholar, GitHub, LinkedIn and CV icons. The email icon is removed on purpose; the email appears only in obfuscated form via `contact_note` in `_config.yml`. |
 | `_data/coauthors.yml`, `_data/venues.yml` | Coauthor links and venue badge colors for the publications list |
 | `assets/img/sumeer_ahmad.jpg` | Profile photo (1400x1400 so every responsive size is real, metadata stripped). Renamed from prof_pic.jpg so browsers that cached the template photo fetch the new one. |
 | `.github/workflows/deploy.yml` | The only workflow kept. Builds the site on every push to `main` and publishes it to `gh-pages`. |
