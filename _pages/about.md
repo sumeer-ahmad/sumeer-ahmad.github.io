@@ -24,12 +24,16 @@ latest_posts:
 ---
 
 <style>
-  /* Smaller, centered round profile photo */
-  .profile img { max-width: 190px; display: block; margin: 0 auto; }
-  .profile .more-info { text-align: center; font-size: 0.78rem; margin-bottom: 1rem; }
+  /* Smaller round profile photo; photo and address aligned to one side, not centered */
+  .profile img { max-width: 190px; display: block; margin: 0 0 0 auto; }
+  .profile .more-info { text-align: right; font-size: 0.78rem; margin-bottom: 1rem; }
   @media (min-width: 576px) { .profile { width: 28%; } }
+  @media (max-width: 575.98px) {
+    .profile img { margin: 0; }
+    .profile .more-info { text-align: left; }
+  }
 </style>
 
 I am a PhD student in Computer Science at UBC, advised by [Nguyen Phong Hoang](https://homepage.np-tokumei.net/). I study Internet censorship and privacy through network measurements.
 
-Before UBC, I did my masters at Stony Brook University with [Michalis Polychronakis](https://www3.cs.stonybrook.edu/~mikepo/), where we worked on practical privacy of domain name encryption protocols.
+Before UBC, I did my masters at Stony Brook University with [Michalis Polychronakis](https://www3.cs.stonybrook.edu/~mikepo/), where we measured practical privacy of domain name encryption protocols.
