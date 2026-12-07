@@ -3,7 +3,8 @@ layout: default
 ---
 <div class="post">
   <header class="post-header">
-    <h1 class="post-title">
+    {% comment %} site customization: the name lives in the navbar; keep the h1 for screen readers and search engines only {% endcomment %}
+    <h1 class="post-title sr-only">
       {% if site.title == 'blank' %}
         <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
         {{ site.last_name }}
