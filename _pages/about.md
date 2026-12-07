@@ -7,7 +7,7 @@ subtitle: PhD student, <a href='https://www.cs.ubc.ca/'>Computer Science</a>, <a
 profile:
   align: right
   image: sumeer_ahmad.jpg
-  image_circular: false # crops the image to make it circular
+  image_circular: true # crops the image to make it circular
   more_info: >
     <p>Department of Computer Science</p>
     <p>University of British Columbia</p>
@@ -23,9 +23,13 @@ latest_posts:
   enabled: false
 ---
 
-I am a PhD student in Computer Science at UBC, advised by [Nguyen Phong Hoang](https://homepage.np-tokumei.net/).
-I study Internet censorship and network privacy through measurement.
-Right now I am measuring how Pakistan censors the Internet ([PKWatch](/projects/1_pkwatch/)) and how much privacy Encrypted Client Hello gives users in practice.
+<style>
+  /* Smaller, centered round profile photo */
+  .profile img { max-width: 190px; display: block; margin: 0 auto; }
+  .profile .more-info { text-align: center; font-size: 0.78rem; margin-bottom: 1rem; }
+  @media (min-width: 576px) { .profile { width: 28%; } }
+</style>
 
-Before UBC, I did an MS at Stony Brook University with [Michalis Polychronakis](https://www3.cs.stonybrook.edu/~mikepo/), where I studied website fingerprinting in IPv6 ([PoPETs 2026](/publications/)).
-I hold a BS in Computer Science from [LUMS](https://lums.edu.pk/).
+I am a PhD student in Computer Science at UBC, advised by [Nguyen Phong Hoang](https://homepage.np-tokumei.net/). I study Internet censorship and privacy through network measurements.
+
+Before UBC, I did my masters at Stony Brook University with [Michalis Polychronakis](https://www3.cs.stonybrook.edu/~mikepo/), where we worked on practical privacy of domain name encryption protocols.
