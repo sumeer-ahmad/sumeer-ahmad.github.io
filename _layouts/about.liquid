@@ -72,7 +72,7 @@ layout: default
         <p class="support-intro">I am grateful to the organizations that have supported my research.</p>
         <div class="support-logos">
           {% for org in site.data.support %}
-            <a class="support-card" href="{{ org.url }}" title="{{ org.name }}: {{ org.note }}">
+            <a class="support-card" href="{{ org.url }}" title="{{ org.name }}{% if org.note %}: {{ org.note }}{% endif %}">
               <span class="support-logo">{% include logos/{{ org.logo }} %}</span>
               {% if org.note %}<span class="support-note">{{ org.note }}</span>{% endif %}
             </a>
