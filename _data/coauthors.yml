@@ -1,7 +1,3 @@
-"polychronakis":
-  - firstname: ["Michalis", "M."]
-    url: https://www3.cs.stonybrook.edu/~mikepo/
-
-"hoang":
-  - firstname: ["Nguyen Phong", "N. P.", "NP"]
-    url: https://homepage.np-tokumei.net/
+# Coauthor links on the publications list, keyed by last name.
+# Left empty on purpose: Sumeer does not want coauthor names hyperlinked.
+{}
