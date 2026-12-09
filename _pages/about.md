@@ -2,7 +2,6 @@
 layout: about
 title: about
 permalink: /
-subtitle: PhD student, <a href='https://www.cs.ubc.ca/'>Computer Science</a>, <a href='https://www.ubc.ca/'>University of British Columbia</a>
 
 profile:
   align: right
@@ -53,6 +52,6 @@ latest_posts:
   .support-note { font-size: 0.75rem; color: var(--global-text-color-light); text-align: center; }
 </style>
 
-I am a PhD student in Computer Science at UBC, advised by [Nguyen Phong Hoang](https://homepage.np-tokumei.net/). I study Internet censorship and privacy through network measurements.
+I am a PhD student in [Computer Science](https://www.cs.ubc.ca/) at [UBC](https://www.ubc.ca/), advised by [Nguyen Phong Hoang](https://homepage.np-tokumei.net/). I study Internet censorship and privacy through network measurements.
 
 Before UBC, I did my masters at Stony Brook University with [Michalis Polychronakis](https://www3.cs.stonybrook.edu/~mikepo/), where we measured practical privacy of domain name encryption protocols.

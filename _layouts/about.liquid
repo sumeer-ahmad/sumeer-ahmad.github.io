@@ -39,7 +39,7 @@ layout: default
     {% endif %}
 
     {% comment %} site customization: subtitle sits beside the photo so photo, subtitle and bio share one top line {% endcomment %}
-    <p class="desc">{{ page.subtitle }}</p>
+    {% if page.subtitle %}<p class="desc">{{ page.subtitle }}</p>{% endif %}
     <div class="clearfix">{{ content }}</div>
 
     <!-- News -->
